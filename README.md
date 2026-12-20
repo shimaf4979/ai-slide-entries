@@ -4,7 +4,7 @@
 
 **提出期間　2026年12月24日 00:00 ～ 2027年1月7日 00:00（日本時間）**
 
-[参加・提出ガイド（全10ページ・PDF）](guide.pdf) ・ [connpassで参加登録](https://connpass.com/event/416011/) ・ [競技ルール](https://www.serendicode.com/special/rules/) ・ [提出例](https://www.serendicode.com/special/pdf-slide-demo/)
+[参加・提出ガイド（全12ページ・PDF）](guide.pdf) ・ [connpassで参加登録](https://connpass.com/event/416011/) ・ [競技ルール](https://www.serendicode.com/special/rules/) ・ [提出例](https://www.serendicode.com/special/pdf-slide-demo/)
 
 ## 提出先の選択
 
