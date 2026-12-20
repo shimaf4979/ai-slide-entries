@@ -4,7 +4,7 @@
 
 **提出期間　2026年12月24日 00:00 ～ 2027年1月7日 00:00（日本時間）**
 
-[connpassで参加登録](https://connpass.com/event/416011/) ・ [競技ルール](https://www.serendicode.com/special/rules/) ・ [提出例](https://www.serendicode.com/special/pdf-slide-demo/)
+[参加・提出ガイド（全10ページ・PDF）](guide.pdf) ・ [connpassで参加登録](https://connpass.com/event/416011/) ・ [競技ルール](https://www.serendicode.com/special/rules/) ・ [提出例](https://www.serendicode.com/special/pdf-slide-demo/)
 
 ## 提出先の選択
 
@@ -35,7 +35,7 @@ connpassの「参加者への情報」で課題資料を取得し、次のどち
 
 1. GitHubにログインし、右上の **Fork → Create fork** で自分のアカウントに複製します。
 2. 自分のForkで **Add file → Create new file** を選び、ファイル名に `entries/自分のGitHub名/Product_prompts.md` と入力します。論文発表は `Ronbun_prompts.md` です。内容を貼り、**Commit changes** で自分のForkのmainに保存します。フォルダも同時にできます。promptsをZIPにする場合は別の提出用Markdownから始めてください。
-3. 作成したフォルダを開き、**Add file → Upload files** から残りを追加してコミットします。ブラウザでアップロードできない大きなファイルはGitHub DesktopやGitで同じフォルダに保存し、Forkにpushします。
+3. 作成したフォルダを開き、**Add file → Upload files** から残りを追加してコミットします。[ブラウザの上限25 MiB](https://docs.github.com/ja/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)を超えるファイルはGitHub DesktopやGitで同じフォルダに保存し、Forkにpushします。
 4. Forkのトップで **Contribute → Open pull request** を選びます。提出先は `shimaf4979/ai-slide-entries` の `main`、送信元は自分のForkの作業ブランチです。
 5. タイトルは `[Product] 公開名` または `[Ronbun] 公開名`。本文のテンプレートに沿って記入し、差分が自分のフォルダだけであることを確認して **Create pull request** を押します。
 6. [PR一覧](https://github.com/shimaf4979/ai-slide-entries/pulls)に自分のPRがOpenで表示されたら提出完了です。マージは不要です。締切前の修正は同じブランチに追加コミットしてください。運営からの連絡はPRのコメントを確認してください。
